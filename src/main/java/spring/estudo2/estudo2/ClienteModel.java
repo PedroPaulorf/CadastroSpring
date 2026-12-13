@@ -9,10 +9,10 @@ public class ClienteModel {
 
     @Id // indica que o atributo id é a chave primária da tabela
     @GeneratedValue(strategy = GenerationType.IDENTITY) // gera um id automaticamente
-    Long id;
-    String nome;
-    String email;
-    int idade;
+    private Long id;
+    private String nome;
+    private String email;
+    private int idade;
 
     public ClienteModel() {
     }
